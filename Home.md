@@ -1,1 +1,2 @@
-Welcome to the grouphug wiki!
+
+The grouphug "platform" is an attempt to marry two simple technologies:  the wiki concept of a "page" and the bog-standard notion of a chat channel or room.  We call the combination of these a "room" and it is the basic named entity in the system.  The page contextualizes the chat, and the chat informs the evolution of the page.  We believe that these two things, in combination with a motivated user group, accomplishes far more than either independently --- a better tool for group communication and collaboration than "just" a wiki, or "just" a chat (e.g. Slack, etc.)
